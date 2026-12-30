@@ -6,8 +6,30 @@ AU  - Liu, Jiangtao
 AU  - Rahmani, Farshid
 AU  - Pan, Ming
 AU  - Lawson, Kathryn
+PY  - 2026
+DA  - 2026/10/19/
+PB  - Zenodo
 VL  - 1.0
 DO  - 10.5281/zenodo.21652642
 UR  - https://doi.org/10.5281/zenodo.21652642
 N1  - Version 1.0 [Software]. Zenodo. Core SMAP–dPL–HBV implementation and processed geographic static attributes.
+ER  -
+
+TY  - JOUR
+TI  - Systematic discrepancies should be addressed before effective parameter learning: Insights from soil moisture simulations using differentiable process-based models
+AU  - Li, Peijun
+AU  - Shen, Chaopeng
+AU  - Liu, Jiangtao
+AU  - Rahmani, Farshid
+AU  - Pan, Ming
+AU  - Lawson, Kathryn
+JO  - Water Resources Research
+T2  - Water Resources Research
+PY  - 2026
+DA  - 2026/11//
+VL  - 62
+IS  - 11
+SP  - e2025WR042382
+DO  - 10.1029/2025WR042382
+UR  - https://doi.org/10.1029/2025WR042382
 ER  -

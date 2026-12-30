@@ -4,6 +4,9 @@
 
 **Systematic discrepancies should be addressed before effective parameter learning: Insights from soil moisture simulations using differentiable process-based models**
 
+Published in *Water Resources Research*, 62(11), e2025WR042382 (November 2026).
+Paper DOI: <https://doi.org/10.1029/2025WR042382>
+
 Authors, in manuscript order:
 
 1. Peijun Li
@@ -205,14 +208,19 @@ are documented in `documentation/VERIFICATION_REPORT.md`.
 
 ## Citation and license
 
-Use `CITATION.cff` or the files in `citation/` when citing this archive. Cite
-the external NLDAS, SMAP, and static-attribute products separately when using
-those data; source references are listed in
+Use `CITATION.cff` or the files in `citation/` when citing the paper and this
+software archive. Cite the external NLDAS, SMAP, and static-attribute products
+separately when using those data; source references are listed in
 `documentation/SOURCE_DATA_AND_LICENSES.md`.
 
-The Zenodo record DOI for Version 1.0 is
-<https://doi.org/10.5281/zenodo.21652642>. Cite it as software and retain the
-version number when referring to this release.
+- **Journal article:** Li, P., Shen, C., Liu, J., Rahmani, F., Pan, M., &
+  Lawson, K. (2026). Systematic discrepancies should be addressed before
+  effective parameter learning: Insights from soil moisture simulations using
+  differentiable process-based models. *Water Resources Research*, 62(11),
+  e2025WR042382. <https://doi.org/10.1029/2025WR042382>
+- **Software archive (Version 1.0, released 2026-10-19):** Zenodo DOI
+  <https://doi.org/10.5281/zenodo.21652642>. Cite it as software and retain the
+  version number when referring to this release.
 
 Release-authored material is provided under the BSD 3-Clause License. See
 `documentation/SOURCE_DATA_AND_LICENSES.md` for inherited-code and data

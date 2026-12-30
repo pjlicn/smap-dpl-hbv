@@ -1,10 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this archive, please cite the archive and the associated manuscript."
+message: "If you use this archive, please cite both the software archive and the associated Water Resources Research article."
 type: software
 title: "SMAP–dPL–HBV: A SMAP-Adapted Differentiable HBV Model with Linear Bias Correction and Static Attributes"
 version: "1.0"
+date-released: "2026-10-19"
 doi: "10.5281/zenodo.21652642"
 url: "https://doi.org/10.5281/zenodo.21652642"
+repository-code: "https://github.com/pjlicn/smap-dpl-hbv"
 authors:
   - family-names: Li
     given-names: Peijun
@@ -31,3 +33,33 @@ keywords:
   - soil moisture
   - SMAP
   - surrogate model
+preferred-citation:
+  type: article
+  title: "Systematic discrepancies should be addressed before effective parameter learning: Insights from soil moisture simulations using differentiable process-based models"
+  authors:
+    - family-names: Li
+      given-names: Peijun
+      affiliation: "Civil and Environmental Engineering, The Pennsylvania State University, University Park, PA, USA"
+    - family-names: Shen
+      given-names: Chaopeng
+      affiliation: "Civil and Environmental Engineering, The Pennsylvania State University, University Park, PA, USA"
+    - family-names: Liu
+      given-names: Jiangtao
+      affiliation: "Civil and Environmental Engineering, The Pennsylvania State University, University Park, PA, USA"
+    - family-names: Rahmani
+      given-names: Farshid
+      affiliation: "Civil and Environmental Engineering, The Pennsylvania State University, University Park, PA, USA"
+    - family-names: Pan
+      given-names: Ming
+      affiliation: "Center for Western Weather and Water Extremes, Scripps Institution of Oceanography, University of California San Diego, La Jolla, CA, USA"
+    - family-names: Lawson
+      given-names: Kathryn
+      affiliation: "Civil and Environmental Engineering, The Pennsylvania State University, University Park, PA, USA"
+  journal: "Water Resources Research"
+  volume: 62
+  issue: 11
+  start: "e2025WR042382"
+  year: 2026
+  month: 11
+  doi: "10.1029/2025WR042382"
+  url: "https://doi.org/10.1029/2025WR042382"
